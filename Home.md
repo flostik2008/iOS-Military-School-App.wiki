@@ -1,1 +1,5 @@
-Welcome to the iOS-Military-School-App wiki!
+* ![](https://pp.vk.me/c636529/v636529159/268f2/W4hbNa6hGR4.jpg)
+* ![](https://pp.vk.me/c636529/v636529159/26458/HNfYaGVtVNo.jpg)
+* ![](https://pp.vk.me/c636529/v636529159/26466/AbFoVTm5qNo.jpg)
+* ![](https://pp.vk.me/c636529/v636529159/2646d/DvWkxe_CR_Y.jpg)
+* ![](https://pp.vk.me/c636529/v636529159/268eb/eBOOQLPKrsU.jpg)
